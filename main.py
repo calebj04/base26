@@ -23,7 +23,7 @@ def main():
         print("\nYou have selected " + mode + "\n")
         print("Please type a string to be decoded")
         decode = input("input: ")
-        print(f"\n{decode} in base26 is {decoder(decode)}\n")
+        print(f"\n{decode} in base10 is {decoder(decode)}\n")
 
     if mode == "encode":
         print("\nYou have selected " + mode + "\n")
