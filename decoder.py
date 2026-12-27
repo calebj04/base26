@@ -1,3 +1,6 @@
+# TODO: Add way to check input for invalid characters
+
+
 def decoder(input):
     output = 0
     length = len(input)
