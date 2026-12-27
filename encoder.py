@@ -13,6 +13,3 @@ def encoder(input):
         input //= 26
 
     return "".join(reversed(output))
-
-
-print(encoder(2003))
