@@ -1,5 +1,5 @@
-from encoder import encoder
 from decoder import decoder
+from encoder import encoder
 
 # TODO: Find a better way to format printing
 
