@@ -1,3 +1,4 @@
+from encoder import encoder
 from decoder import decoder
 
 # TODO: Find a better way to format printing
@@ -28,9 +29,7 @@ def main():
         print("\nYou have selected " + mode + "\n")
         print("Please type a number to be encoded")
         encode = input("input: ")
-        print(
-            f"\nSorry, the encode function has not be defined yet. Here is your number {encode}\n"
-        )
+        print(f"\n{encode} in base26 is {encoder(encode)}\n")
 
     print("Thanks for using my program! Goodbye!")
 
