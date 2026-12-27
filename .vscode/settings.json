@@ -1,3 +1,9 @@
 {
-  "python-envs.defaultEnvManager": "ms-python.python:system"
+  "python-envs.defaultEnvManager": "ms-python.python:system",
+  "github.copilot.enable": {
+    "*": false
+  },
+  "files.exclude": {
+    "**/__pycache__": true
+  }
 }
