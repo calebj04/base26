@@ -2,6 +2,9 @@
 
 
 def encoder(input):
+    # TODO: Find a better way to check for numbers
+    input = int(input)
+
     if input == 0:
         return "A"
 
